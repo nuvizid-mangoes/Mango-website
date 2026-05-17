@@ -1,0 +1,247 @@
+{
+  "business": {
+    "name": "Shades of Mangoes",
+    "tagline": "Fresh mango orders, confirmed personally.",
+    "page_title": "Shades of Mangoes",
+    "page_icon": "MB",
+    "hero_title": "Farm-fresh mangoes delivered after personal confirmation.",
+    "hero_copy": "Choose your mango box, share delivery details, and receive a confirmation call or message before payment. Every box has a minimum order of 50 pieces and weighs around 15-20 kg.",
+    "hero_image": "https://images.unsplash.com/photo-1601493700631-2b16ec4b4716?auto=format&fit=crop&w=1800&q=88",
+    "summary_image": "https://images.unsplash.com/photo-1553279768-865429fa0078?auto=format&fit=crop&w=900&q=85"
+  },
+  "mangoes": [
+    {
+      "name": "Banginapalli",
+      "display_name": "Banginapalli (బంగినపల్లి మామిడి)",
+      "box_price": 1500,
+      "min_pieces": 50,
+      "weight_range": "15-20 kg",
+      "in_stock": true,
+      "tag": "Family Box",
+      "image": "data/images/banginapalli.jpeg",
+      "description": "Banginapalli mango box with large, sweet, low-fiber fruits.",
+      "best_for": "Family orders and gifting"
+    },
+    {
+      "name": "Chinna Rasam",
+      "display_name": "Chinna Rasam (చిన్న రసం)",
+      "box_price": 1800,
+      "min_pieces": 50,
+      "weight_range": "15-20 kg",
+      "in_stock": true,
+      "tag": "Rasam Box",
+      "image": "data/images/chinna.jpeg",
+      "description": "Small rasam mangoes with lively sweetness and rich juice.",
+      "best_for": "Juice and home sharing"
+    },
+    {
+      "name": "Pedda Rasam",
+      "display_name": "Pedda Rasam (పెద్ద రసం)",
+      "box_price": 2000,
+      "min_pieces": 50,
+      "weight_range": "15-20 kg",
+      "in_stock": true,
+      "tag": "Rasam Box",
+      "image": "data/images/pedda.jpeg",
+      "description": "Larger rasam mangoes with generous pulp and full seasonal flavor.",
+      "best_for": "Bulk orders and juice"
+    },
+    {
+      "name": "Totapur",
+      "display_name": "Totapur (తోతాపూర్ / కలెక్టర్ మామిడి)",
+      "box_price": 1000,
+      "min_pieces": 50,
+      "weight_range": "15-20 kg",
+      "in_stock": true,
+      "tag": "Value Box",
+      "image": "data/images/totapur.jpeg",
+      "description": "Totapur mangoes, also known locally as collector mangoes, packed as a value box.",
+      "best_for": "Home use and larger orders"
+    },
+    {
+      "name": "Cheruku Rasam",
+      "display_name": "Cheruku Rasam (చెరుకు రసం)",
+      "box_price": 2000,
+      "min_pieces": 50,
+      "weight_range": "15-20 kg",
+      "in_stock": true,
+      "tag": "Premium Rasam",
+      "image": "data/images/cheruku.jpeg",
+      "description": "Sweet cheruku rasam mangoes with a juicy finish and seasonal richness.",
+      "best_for": "Premium rasam lovers"
+    },
+    {
+      "name": "Naatu Mangoes",
+      "display_name": "Naatu Mangoes (నాటు మామిడి)",
+      "box_price": 1500,
+      "min_pieces": 50,
+      "weight_range": "15-20 kg",
+      "in_stock": true,
+      "tag": "Village Box",
+      "image": "data/images/naatu.jpeg",
+      "description": "Traditional naatu mangoes packed fresh for everyday home use.",
+      "best_for": "Local flavor and family sharing"
+    },
+    {
+      "name": "Suvarna Rekha",
+      "display_name": "Suvarna Rekha (సువర్ణ రేఖ)",
+      "box_price": 2000,
+      "min_pieces": 50,
+      "weight_range": "15-20 kg",
+      "in_stock": true,
+      "tag": "Premium Box",
+      "image": "data/images/suvarna.jpeg",
+      "description": "Suvarna Rekha mangoes with bright color and rich seasonal sweetness.",
+      "best_for": "Gifting and premium home orders"
+    },
+    {
+      "name": "Ima Pasand",
+      "display_name": "Ima Pasand (ఇమా పసండ)",
+      "box_price": 3000,
+      "min_pieces": 50,
+      "weight_range": "15-20 kg",
+      "in_stock": true,
+      "tag": "Signature Box",
+      "image": "data/images/ima.jpeg",
+      "description": "Ima Pasand mangoes with a rich aroma and premium eating quality.",
+      "best_for": "Special occasions and premium buyers"
+    },
+    {
+      "name": "Pedda Naatu",
+      "display_name": "Pedda Naatu (పెద్ద నాటు)",
+      "box_price": 1800,
+      "min_pieces": 50,
+      "weight_range": "15-20 kg",
+      "in_stock": true,
+      "tag": "Farm Box",
+      "image": "data/images/pedhar.jpeg",
+      "description": "Large naatu mangoes packed as a hearty seasonal farm box.",
+      "best_for": "Bulk home orders and traditional taste"
+    }
+  ],
+  "metrics": [
+    {
+      "value": "9",
+      "label": "Seasonal mango varieties"
+    },
+    {
+      "value": "24h",
+      "label": "Order confirmation window"
+    },
+    {
+      "value": "No pay",
+      "label": "Payment only after confirmation"
+    },
+    {
+      "value": "Fresh",
+      "label": "Hand packed before dispatch"
+    }
+  ],
+  "pages": {
+    "home": {
+      "title": "Fresh Mango Boxes",
+      "copy": "Beautiful seasonal mango boxes for home orders, gifting, and direct farm pickup."
+    },
+    "order": {
+      "title": "Place an Order",
+      "copy": "Choose one or more mango boxes, then send your details for confirmation."
+    },
+    "delivery": {
+      "title": "Delivery Format",
+      "copy": "Each order is confirmed personally before dispatch so pricing, timing, and stock stay clear."
+    },
+    "contact": {
+      "title": "Contact",
+      "copy": "Reach out directly if you want to confirm availability or ask about a box before ordering."
+    }
+  },
+  "navigation": [
+    "Home",
+    "Order",
+    "Delivery",
+    "Contact"
+  ],
+  "section_titles": {
+    "featured_mangoes": "Available Mango Boxes",
+    "catalog_features": "Why Customers Buy Here"
+  },
+  "info_bands": {
+    "home": {
+      "title": "Orders are confirmed before payment.",
+      "copy": "Customers send their request from the website. You receive the order details by email, then contact them to finalize stock, delivery time, and total price."
+    },
+    "delivery": {
+      "title": "Clear box format.",
+      "copy": "Each mango box has a minimum order of 50 pieces and weighs around 15-20 kg."
+    },
+    "contact": {
+      "title": "Direct contact is always open.",
+      "copy": "Customers can call, email, or message on Instagram if they want to confirm a box before placing the order."
+    }
+  },
+  "catalog_features": [
+    {
+      "title": "Seasonal Stock",
+      "copy": "The catalog can be updated anytime with current varieties and rates."
+    },
+    {
+      "title": "Direct Confirmation",
+      "copy": "Every order reaches you first, so availability stays accurate."
+    },
+    {
+      "title": "Box Packing",
+      "copy": "Orders are packed as variety boxes or mixed mango boxes."
+    }
+  ],
+  "delivery_features": [
+    {
+      "title": "Minimum Box",
+      "copy": "Every mango box starts at 50 pieces."
+    },
+    {
+      "title": "Approx Weight",
+      "copy": "Each box is approximately 15-20 kg."
+    },
+    {
+      "title": "Confirmation First",
+      "copy": "Delivery timing and final confirmation happen personally after the order request."
+    }
+  ],
+  "contact_cards": [
+    {
+      "title": "Name",
+      "copy": "Shades of Mangoes",
+      "href": ""
+    },
+    {
+      "title": "Phone",
+      "copy": "+91 9347623628",
+      "href": "tel:+919347623628"
+    },
+    {
+      "title": "Email",
+      "copy": "nuzividjuicymangoes@gmail.com",
+      "href": "mailto:nuzividjuicymangoes@gmail.com"
+    },
+    {
+      "title": "Instagram",
+      "copy": "@shades_of_mangoes",
+      "href": "https://instagram.com/shades_of_mangoes"
+    }
+  ],
+  "order_steps": [
+    "Customer sends the order request.",
+    "You receive the details by email.",
+    "You confirm availability, delivery, and payment directly."
+  ],
+  "order_summary": {
+    "title": "How it works",
+    "highlight": "No online payment required",
+    "copy": "Perfect for local mango businesses that prefer personal confirmation."
+  },
+  "settings": {
+    "min_boxes": 1,
+    "max_boxes": 50,
+    "default_boxes": 0
+  }
+}
