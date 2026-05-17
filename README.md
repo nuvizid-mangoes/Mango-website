@@ -76,7 +76,15 @@ BREVO_SENDER_EMAIL=your_verified_sender@example.com
 OWNER_EMAIL=your_order_receiver@example.com
 ```
 
-If no notification credentials are configured, orders are still saved in `data/orders.jsonl`.
+If `SAVE_ORDERS_LOCALLY=true`, orders are saved in `data/orders.jsonl`.
+
+For platforms like Vercel, keep:
+
+```text
+SAVE_ORDERS_LOCALLY=false
+```
+
+That allows the API to accept orders and send notifications without trying to write to the local filesystem.
 
 Check email configuration:
 

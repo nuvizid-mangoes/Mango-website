@@ -1,6 +1,8 @@
 import os
+from pathlib import Path
 
 import streamlit as st
+from dotenv import load_dotenv
 
 from frontend_components import (
     load_stock,
@@ -10,6 +12,8 @@ from frontend_components import (
     render_order_page,
 )
 
+ROOT_DIR = Path(__file__).resolve().parent
+load_dotenv(ROOT_DIR / ".env")
 
 BACKEND_URL = os.getenv("BACKEND_URL", "http://127.0.0.1:8000").rstrip("/")
 

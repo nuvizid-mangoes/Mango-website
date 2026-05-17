@@ -15,6 +15,7 @@ ROOT_DIR = Path(__file__).resolve().parents[1]
 DATA_DIR = ROOT_DIR / "data"
 ORDERS_FILE = DATA_DIR / "orders.jsonl"
 STOCK_FILE = ROOT_DIR / "mango_stock.json"
+SAVE_ORDERS_LOCALLY = os.getenv("SAVE_ORDERS_LOCALLY", "false").strip().lower() in {"1", "true", "yes", "on"}
 
 load_dotenv(ROOT_DIR / ".env")
 
@@ -148,13 +149,14 @@ def create_order(order: OrderCreate) -> OrderResponse:
         "items": items,
     }
 
-    try:
-        save_order(order_record)
-    except Exception as exc:
-        raise HTTPException(
-            status_code=500,
-            detail=f"Order could not be saved: {exc}",
-        ) from exc
+    if SAVE_ORDERS_LOCALLY:
+        try:
+            save_order(order_record)
+        except Exception as exc:
+            raise HTTPException(
+                status_code=500,
+                detail=f"Order could not be saved: {exc}",
+            ) from exc
 
     notify_owner(order_record)
     notify_customer(order_record)
